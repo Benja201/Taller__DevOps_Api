@@ -1,0 +1,22 @@
+{
+  "name": "taller-api",
+  "version": "1.0.0",
+  "description": "API REST simple de tareas (Taller DevOps e Integración Continua)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --coverage --coverageReporters=lcov --coverageReporters=text-summary"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": ["src/**/*.js", "!src/server.js"]
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
